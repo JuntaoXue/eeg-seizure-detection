@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHB-MIT seizure detection: published models ranked</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface-1: #fcfcfb;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11,11,11,0.10);
+  --series-1: #2a78d6; /* patient-specific */
+  --series-2: #eb6834; /* cross-patient */
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface-1: #1a1a19;
+    --text-primary: #f0efec; --text-secondary: #c3c2b7; --text-muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+    --series-1: #3987e5; --series-2: #d95926;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface-1: #1a1a19;
+  --text-primary: #f0efec; --text-secondary: #c3c2b7; --text-muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --border: rgba(255,255,255,0.10);
+  --series-1: #3987e5; --series-2: #d95926;
+}
+html, body { margin: 0; }
+.viz-root {
+  background: var(--page); color: var(--text-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh; padding: 32px 24px 48px; box-sizing: border-box;
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+h1 { font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+.sub { color: var(--text-secondary); font-size: 14px; line-height: 1.5; margin: 0 0 20px; max-width: 760px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 20px 20px 12px; }
+.legend { display: flex; gap: 20px; font-size: 13px; color: var(--text-secondary); margin: 0 0 8px; flex-wrap: wrap; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: inherit; }
+.tip {
+  position: fixed; pointer-events: none; opacity: 0; transition: opacity .08s;
+  background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 8px; padding: 10px 12px; font-size: 12.5px; line-height: 1.45; max-width: 320px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.12); z-index: 10;
+}
+.tip b { font-weight: 600; }
+.tip .m { color: var(--text-secondary); }
+.notes { font-size: 13px; color: var(--text-secondary); line-height: 1.55; margin-top: 16px; }
+.notes li { margin-bottom: 4px; }
+details { margin-top: 20px; }
+summary { cursor: pointer; font-size: 14px; color: var(--text-secondary); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 10px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <h1>Published seizure-detection models on CHB-MIT, ranked</h1>
+  <p class="sub">Event-level results: the share of seizures detected (higher is better) and false alarms per hour (lower is better). Models are ranked by seizures detected within each evaluation setting. Patient-specific models train on the test patient's own seizures, so they score higher than cross-patient models, which are tested on unseen patients. Compare models only within the same group.</p>
+
+  <div class="card">
+    <div class="legend">
+      <span><i class="sw" style="background:var(--series-1)"></i>Patient-specific (trained on the same patient)</span>
+      <span><i class="sw" style="background:var(--series-2)"></i>Cross-patient (tested on unseen patients)</span>
+    </div>
+    <svg id="chart" role="img" aria-label="Two aligned bar charts. Left: percent of seizures detected. Right: false alarms per hour. Rows are published models grouped by evaluation setting."></svg>
+  </div>
+
+  <ul class="notes">
+    <li><b>Your project's setting is cross-patient</b>, since your README splits train and test by patient. Realistic targets come from the orange rows: about 60–85% of seizures detected at roughly 0.3–1.4 false alarms per hour.</li>
+    <li>Many papers report window-level accuracy, sensitivity or specificity of 96–99% on CHB-MIT. These numbers often come from random window splits that mix one patient's data across train and test, or from a subset of patients. They aren't comparable to the numbers above, so they're excluded.</li>
+    <li>† These numbers are quoted secondhand in Zhong et al. (2024), not taken from the original papers. ‡ These numbers come from an extracted summary of the arXiv HTML version, not the PDF tables; check them before citing. The Shoeb false-alarm figure is a median; the other figures are means.</li>
+  </ul>
+
+  <details>
+    <summary>Table view and sources</summary>
+    <table id="tbl"><thead><tr><th>Model</th><th>Setting</th><th class="num">Seizures detected</th><th class="num">False alarms / h</th><th>Protocol</th><th>Source</th></tr></thead><tbody></tbody></table>
+  </details>
+</div>
+<div class="tip" id="tip"></div>
+</div>
+
+<script>
+const DATA = [
+  // Patient-specific
+  {g:"ps", name:"CNN, 22 ch (Zhao et al. 2021)", sens:97.8, fph:1.25, proto:"Re-implemented by Ingolfsson et al. with leave-one-record-out CV on all 23 cases (177/181 seizures), with 3-window smoothing.", src:"Ingolfsson et al. 2023, EpiDeNet, Table II", url:"https://arxiv.org/abs/2309.07135"},
+  {g:"ps", name:"S-transform + Transformer (Zhong et al. 2024)", sens:96.57, fph:0.38, proto:"Per patient: trained on earlier seizures, tested on later seizures in time order. chb16 excluded.", src:"Sensors 24(1):77", url:"https://www.mdpi.com/1424-8220/24/1/77"},
+  {g:"ps", name:"SVM + filter-bank features (Shoeb & Guttag 2010)", sens:96, fph:2/24, proto:"Leave-one-record-out per patient on 24 cases, 173 seizures. False alarm rate is a median (2 per 24 h).", src:"ICML 2010 (shipped with the dataset)", url:"https://physionet.org/content/chbmit/1.0.0/"},
+  {g:"ps", name:"Wavelet + Bi-GRU (Zhang et al.) †", sens:93.89, fph:0.31, proto:"Event-based, 128 events. Quoted in Zhong et al. 2024.", src:"via Zhong et al. 2024", url:"https://www.mdpi.com/1424-8220/24/1/77"},
+  {g:"ps", name:"EpiDeNet CNN, 4 temporal ch (2023)", sens:91.2, fph:2.24, proto:"Leave-one-record-out CV on all 23 cases (165/181 seizures), with 3-window smoothing. Uses only 4 channels for wearables.", src:"Ingolfsson et al. 2023, Table II", url:"https://arxiv.org/abs/2309.07135"},
+  {g:"ps", name:"Rational decomposition + LGBP (Samiee et al.) †", sens:91.13, fph:0.35, proto:"Event-based. Quoted in Zhong et al. 2024.", src:"via Zhong et al. 2024", url:"https://www.mdpi.com/1424-8220/24/1/77"},
+  // Cross-patient
+  {g:"cp", name:"CNN + BiLSTM on EEG images (Thodoroff et al. 2016)", sens:85, fph:0.8, proto:"Leave-one-patient-out: trained on N−1 patients, tested on the held-out patient. 30 s segments.", src:"MLHC 2016, arXiv 1608.00220", url:"https://arxiv.org/abs/1608.00220"},
+  {g:"cp", name:"CNN-Transformer + belief matching (Peh et al. 2022) ‡", sens:67.8, fph:0.421, proto:"Trained on the TUH seizure corpus and applied to CHB-MIT without retraining. 10 s segments, MOES scoring.", src:"arXiv 2208.00025", url:"https://arxiv.org/abs/2208.00025"},
+  {g:"cp", name:"Encevis, commercial (Fürbass et al. 2014)", sens:67, fph:0.32, proto:"Generic detector run on CHB-MIT. Quoted in Thodoroff et al. 2016.", src:"via Thodoroff et al. 2016", url:"https://arxiv.org/abs/1608.00220"},
+  {g:"cp", name:"REVEAL, commercial (Wilson et al. 2004)", sens:61, fph:33/24, proto:"Generic neural-network detector, evaluated on the CHB-MIT data by Shoeb & Guttag (33 false alarms per 24 h).", src:"Shoeb & Guttag 2010, Sec. 6", url:"https://physionet.org/content/chbmit/1.0.0/"},
+];
+const GROUPS = [
+  {key:"ps", label:"Patient-specific", color:"var(--series-1)"},
+  {key:"cp", label:"Cross-patient", color:"var(--series-2)"},
+];
+
+const svg = document.getElementById("chart");
+const NS = "http://www.w3.org/2000/svg";
+const el = (t, a={}, parent=svg) => { const n = document.createElementNS(NS, t); for (const k in a) n.setAttribute(k, a[k]); parent.appendChild(n); return n; };
+
+const W = 1000, labelW = 330, gap = 48, rightPad = 44;
+const panelW = (W - labelW - gap - rightPad) / 2;
+const x1 = labelW, x2 = labelW + panelW + gap;
+const rowH = 30, barH = 16, groupHead = 34, top = 30;
+const sMax = 100, fMax = 2.5;
+
+let rows = [];
+let y = top;
+GROUPS.forEach(g => {
+  rows.push({head:g, y});
+  y += groupHead;
+  DATA.filter(d => d.g === g.key).sort((a,b) => b.sens - a.sens).forEach(d => { rows.push({d, g, y}); y += rowH; });
+  y += 10;
+});
+const H = y + 30;
+svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+// panel titles
+el("text", {x:x1, y:14, "font-size":13, "font-weight":600, fill:"var(--text-primary)"}).textContent = "Seizures detected (%)  ↑ better";
+el("text", {x:x2, y:14, "font-size":13, "font-weight":600, fill:"var(--text-primary)"}).textContent = "False alarms per hour  ↓ better";
+
+// grids
+const gTop = top - 4, gBot = H - 28;
+[0,25,50,75,100].forEach(v => {
+  const x = x1 + v/sMax*panelW;
+  el("line", {x1:x, x2:x, y1:gTop, y2:gBot, stroke: v===0 ? "var(--axis)" : "var(--grid)", "stroke-width":1});
+  el("text", {x, y:gBot+16, "font-size":11, fill:"var(--text-muted)", "text-anchor":"middle"}).textContent = v;
+});
+[0,0.5,1,1.5,2,2.5].forEach(v => {
+  const x = x2 + v/fMax*panelW;
+  el("line", {x1:x, x2:x, y1:gTop, y2:gBot, stroke: v===0 ? "var(--axis)" : "var(--grid)", "stroke-width":1});
+  el("text", {x, y:gBot+16, "font-size":11, fill:"var(--text-muted)", "text-anchor":"middle"}).textContent = v;
+});
+
+// bar with square baseline end, 4px rounded data end
+const bar = (x, yc, w, color, parent) => {
+  const r = Math.min(4, w/2), t = yc - barH/2, b = yc + barH/2;
+  const d = `M${x},${t} H${x+w-r} Q${x+w},${t} ${x+w},${t+r} V${b-r} Q${x+w},${b} ${x+w-r},${b} H${x} Z`;
+  return el("path", {d, fill:color}, parent);
+};
+
+const tip = document.getElementById("tip");
+const fmtF = v => v < 0.1 ? v.toFixed(3) : v.toFixed(2);
+
+rows.forEach(r => {
+  if (r.head) {
+    el("text", {x:0, y:r.y+22, "font-size":12, "font-weight":600, fill:"var(--text-secondary)", "letter-spacing":"0.02em"}).textContent = r.head.label.toUpperCase();
+    return;
+  }
+  const {d, g} = r, yc = r.y + rowH/2;
+  const grp = el("g", {tabindex:0, style:"cursor:default;outline:none"});
+  el("rect", {x:0, y:r.y, width:W, height:rowH, fill:"transparent", class:"hit"}, grp);
+  const name = el("text", {x:labelW-14, y:yc+4, "font-size":13, fill:"var(--text-primary)", "text-anchor":"end"}, grp);
+  name.textContent = d.name;
+  const ws = d.sens/sMax*panelW, wf = Math.min(d.fph, fMax)/fMax*panelW;
+  bar(x1, yc, ws, g.color, grp);
+  bar(x2, yc, Math.max(wf, 2), g.color, grp);
+  el("text", {x:x1+ws+6, y:yc+4, "font-size":12, fill:"var(--text-secondary)"}, grp).textContent = (d.sens % 1 ? d.sens.toFixed(1) : d.sens) + "%";
+  el("text", {x:x2+wf+6, y:yc+4, "font-size":12, fill:"var(--text-secondary)"}, grp).textContent = fmtF(d.fph);
+
+  const show = (ev) => {
+    tip.innerHTML = `<b>${d.name}</b><br><span class="m">${GROUPS.find(x=>x.key===d.g).label}</span><br>Seizures detected: <b>${d.sens}%</b><br>False alarms / h: <b>${fmtF(d.fph)}</b><br><span class="m">${d.proto}</span><br><span class="m">Source: ${d.src}</span>`;
+    tip.style.opacity = 1;
+    const bx = ev.clientX ?? grp.getBoundingClientRect().left + 200, by = ev.clientY ?? grp.getBoundingClientRect().top;
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    tip.style.left = Math.min(bx + 14, innerWidth - tw - 8) + "px";
+    tip.style.top = Math.min(by + 14, innerHeight - th - 8) + "px";
+    grp.querySelector(".hit").setAttribute("fill", "var(--grid)");
+    grp.querySelector(".hit").setAttribute("fill-opacity", "0.45");
+  };
+  const hide = () => { tip.style.opacity = 0; grp.querySelector(".hit").setAttribute("fill", "transparent"); };
+  grp.addEventListener("mousemove", show); grp.addEventListener("focus", show);
+  grp.addEventListener("mouseleave", hide); grp.addEventListener("blur", hide);
+});
+
+// table view
+const tb = document.querySelector("#tbl tbody");
+GROUPS.forEach(g => DATA.filter(d => d.g === g.key).sort((a,b)=>b.sens-a.sens).forEach(d => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td>${d.name}</td><td>${g.label}</td><td class="num">${d.sens}%</td><td class="num">${fmtF(d.fph)}</td><td>${d.proto}</td><td><a href="${d.url}" target="_blank" rel="noopener">${d.src}</a></td>`;
+  tb.appendChild(tr);
+}));
+</script>
+</body>
+</html>

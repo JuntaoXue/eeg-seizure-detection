@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data and experiment outputs (raw CHB-MIT EEG is never committed)
+data/
+runs/
+*.edf
+*.npy
+*.npz
+*.pt
+
+# OS / Office temp files
+.DS_Store
+~$*
