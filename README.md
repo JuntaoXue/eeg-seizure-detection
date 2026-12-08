@@ -57,3 +57,64 @@ The model is EEGViT (Yang & Modesitt, KDD 2023): a temporal convolution filter b
 - Baseline and deep-learning model comparisons.
 - Learning curves, confusion matrices, and an analysis of detection errors.
 - A final report describing the methods, results, and limitations.
+
+## Final model: STFT + EEGViT
+
+The final model is in the `model_final version/` folder.
+
+- Input: 10-second EEG windows, 16 bipolar channels, resampled to 200 Hz.
+- Model: a fixed STFT, a convolution layer, and an ImageNet-pretrained ViT-Base with a CLS classifier.
+- Split: patients chb01–chb20 for training, chb21–chb22 for validation, chb23–chb24 for testing.
+
+| File | Purpose |
+| --- | --- |
+| `model.py` | STFT, projection layers, pretrained ViT, classifier |
+| `data.py` | Prepare the CHB-MIT recordings and load the windows |
+| `run.py` | Train, evaluate, or predict |
+| `download_manifest.json` | List of the recordings used |
+| `RESULTS.json` | Results of the completed run |
+| `THIRD_PARTY_LICENSE.txt` | License of the CBraMod code that the preprocessing follows |
+
+### How to run
+
+Install the packages and download the pretrained ViT weights from Hugging Face:
+
+```bash
+pip install -r requirements.txt
+cd "model_final version"
+```
+
+```python
+from huggingface_hub import snapshot_download
+snapshot_download(
+    repo_id="google/vit-base-patch16-224",
+    revision="3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3",
+    allow_patterns=["model.safetensors", "config.json"],
+    local_dir="weights/imagenet",
+)
+```
+
+Prepare the data, then train:
+
+```bash
+python data.py --raw /path/to/chbmit --cache cache/chbmit --workers 4
+python run.py --mode train --cache cache/chbmit --pretrained weights/imagenet/model.safetensors --out runs/stft_cls --device cuda --amp bf16
+```
+
+### Results
+
+Test patients chb23 and chb24, one run, seed 3407, threshold 0.5.
+
+| Metric | Value |
+| --- | ---: |
+| Balanced accuracy | 71.86% |
+| AUROC | 90.09% |
+| AUC-PR | 34.24% |
+| Seizure-window recall | 44.44% (112 / 252) |
+| False-positive windows | 121 / 16,712 |
+
+These are window-level results. They are not seizure-event sensitivity or false alarms per hour.
+
+### Limitations
+
+The preprocessing and data split follow the public CBraMod benchmark. Window labels are based on seizure boundaries. The results come from a single run.
