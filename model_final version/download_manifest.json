@@ -1,0 +1,3025 @@
+{
+  "dataset": "CHB-MIT Scalp EEG Database 1.0.0",
+  "dataset_url": "https://physionet.org/content/chbmit/1.0.0/",
+  "recordings": 605,
+  "summaries": 21,
+  "total_bytes": 41872045107,
+  "files": [
+    {
+      "path": "chb01/chb01-summary.txt",
+      "bytes": 5355
+    },
+    {
+      "path": "chb01/chb01_01.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_02.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_03.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_04.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_05.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_06.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_07.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_08.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_09.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_10.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_11.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_12.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_13.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_14.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_15.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_16.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_17.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_18.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_19.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_20.edf",
+      "bytes": 31365632
+    },
+    {
+      "path": "chb01/chb01_21.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_22.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_23.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_24.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_25.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_26.edf",
+      "bytes": 27385344
+    },
+    {
+      "path": "chb01/chb01_27.edf",
+      "bytes": 7071744
+    },
+    {
+      "path": "chb01/chb01_29.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_30.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_31.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_32.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_33.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_34.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_36.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_37.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_38.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_39.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_40.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_41.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_42.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_43.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb01/chb01_46.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02-summary.txt",
+      "bytes": 4471
+    },
+    {
+      "path": "chb02/chb02_01.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_02.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_03.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_04.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_05.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_06.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_07.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_08.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_09.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_10.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_11.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_12.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_13.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_14.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_15.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_16.edf",
+      "bytes": 11299328
+    },
+    {
+      "path": "chb02/chb02_17.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_18.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_19.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_20.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_21.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_22.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_23.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_24.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_25.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_26.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_27.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_28.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_29.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_30.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_31.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_32.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_33.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_34.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb02/chb02_35.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03-summary.txt",
+      "bytes": 4935
+    },
+    {
+      "path": "chb03/chb03_01.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_02.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_03.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_04.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_05.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_06.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_07.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_08.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_09.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_10.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_11.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_12.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_13.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_14.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_15.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_16.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_17.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_18.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_19.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_20.edf",
+      "bytes": 42470400
+    },
+    {
+      "path": "chb03/chb03_21.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_22.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_23.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_24.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_25.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_26.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_27.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_28.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_29.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_30.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_31.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_32.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_33.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_34.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_35.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_36.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_37.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb03/chb03_38.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb04/chb04-summary.txt",
+      "bytes": 5645
+    },
+    {
+      "path": "chb04/chb04_01.edf",
+      "bytes": 169556992
+    },
+    {
+      "path": "chb04/chb04_02.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb04/chb04_03.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb04/chb04_04.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb04/chb04_05.edf",
+      "bytes": 112302080
+    },
+    {
+      "path": "chb04/chb04_06.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb04/chb04_07.edf",
+      "bytes": 92117248
+    },
+    {
+      "path": "chb04/chb04_08.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_09.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_10.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_11.edf",
+      "bytes": 59382016
+    },
+    {
+      "path": "chb04/chb04_12.edf",
+      "bytes": 177199360
+    },
+    {
+      "path": "chb04/chb04_13.edf",
+      "bytes": 176929024
+    },
+    {
+      "path": "chb04/chb04_14.edf",
+      "bytes": 177174784
+    },
+    {
+      "path": "chb04/chb04_15.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_16.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_17.edf",
+      "bytes": 168745216
+    },
+    {
+      "path": "chb04/chb04_18.edf",
+      "bytes": 177260800
+    },
+    {
+      "path": "chb04/chb04_19.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_21.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_22.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_23.edf",
+      "bytes": 131291392
+    },
+    {
+      "path": "chb04/chb04_24.edf",
+      "bytes": 177027328
+    },
+    {
+      "path": "chb04/chb04_25.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_26.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_27.edf",
+      "bytes": 177285376
+    },
+    {
+      "path": "chb04/chb04_28.edf",
+      "bytes": 177236224
+    },
+    {
+      "path": "chb04/chb04_29.edf",
+      "bytes": 176990464
+    },
+    {
+      "path": "chb04/chb04_30.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_31.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_32.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_33.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_34.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_35.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_36.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_37.edf",
+      "bytes": 68978944
+    },
+    {
+      "path": "chb04/chb04_38.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_39.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_40.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_41.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb04/chb04_42.edf",
+      "bytes": 71559424
+    },
+    {
+      "path": "chb04/chb04_43.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb05/chb05-summary.txt",
+      "bytes": 4911
+    },
+    {
+      "path": "chb05/chb05_01.edf",
+      "bytes": 42517504
+    },
+    {
+      "path": "chb05/chb05_02.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_03.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_04.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_05.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_06.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_07.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_08.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_09.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_10.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_11.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_12.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_13.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_14.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_15.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_16.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_17.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_18.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_19.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_20.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_21.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_22.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_23.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_24.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_25.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_26.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_27.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_28.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_29.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_30.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_31.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_32.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_33.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_34.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_35.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_36.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_37.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_38.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb05/chb05_39.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb06/chb06-summary.txt",
+      "bytes": 3083
+    },
+    {
+      "path": "chb06/chb06_01.edf",
+      "bytes": 169898496
+    },
+    {
+      "path": "chb06/chb06_02.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_03.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_04.edf",
+      "bytes": 156167680
+    },
+    {
+      "path": "chb06/chb06_05.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_06.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_07.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_08.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_09.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_10.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_12.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_13.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_14.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_15.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_16.edf",
+      "bytes": 35687424
+    },
+    {
+      "path": "chb06/chb06_17.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb06/chb06_18.edf",
+      "bytes": 93366272
+    },
+    {
+      "path": "chb06/chb06_24.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07-summary.txt",
+      "bytes": 2711
+    },
+    {
+      "path": "chb07/chb07_01.edf",
+      "bytes": 169710080
+    },
+    {
+      "path": "chb07/chb07_02.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_03.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_04.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_05.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_06.edf",
+      "bytes": 57944064
+    },
+    {
+      "path": "chb07/chb07_07.edf",
+      "bytes": 54882304
+    },
+    {
+      "path": "chb07/chb07_08.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_09.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_10.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_11.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_12.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_13.edf",
+      "bytes": 43883520
+    },
+    {
+      "path": "chb07/chb07_14.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_15.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_16.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_17.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb07/chb07_18.edf",
+      "bytes": 142024704
+    },
+    {
+      "path": "chb07/chb07_19.edf",
+      "bytes": 169710080
+    },
+    {
+      "path": "chb08/chb08-summary.txt",
+      "bytes": 2946
+    },
+    {
+      "path": "chb08/chb08_02.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_03.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_04.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_05.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_10.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_11.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_12.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_13.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_14.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_15.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_16.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_17.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_18.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_19.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_20.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_21.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_22.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_23.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_24.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb08/chb08_29.edf",
+      "bytes": 42670592
+    },
+    {
+      "path": "chb09/chb09-summary.txt",
+      "bytes": 3245
+    },
+    {
+      "path": "chb09/chb09_01.edf",
+      "bytes": 94484992
+    },
+    {
+      "path": "chb09/chb09_02.edf",
+      "bytes": 176941312
+    },
+    {
+      "path": "chb09/chb09_03.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_04.edf",
+      "bytes": 177137920
+    },
+    {
+      "path": "chb09/chb09_05.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_06.edf",
+      "bytes": 176941312
+    },
+    {
+      "path": "chb09/chb09_07.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_08.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_09.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_10.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_11.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_12.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_13.edf",
+      "bytes": 177015040
+    },
+    {
+      "path": "chb09/chb09_14.edf",
+      "bytes": 177088768
+    },
+    {
+      "path": "chb09/chb09_15.edf",
+      "bytes": 177211648
+    },
+    {
+      "path": "chb09/chb09_16.edf",
+      "bytes": 167012608
+    },
+    {
+      "path": "chb09/chb09_17.edf",
+      "bytes": 11974912
+    },
+    {
+      "path": "chb09/chb09_18.edf",
+      "bytes": 176953600
+    },
+    {
+      "path": "chb09/chb09_19.edf",
+      "bytes": 70048000
+    },
+    {
+      "path": "chb10/chb10-summary.txt",
+      "bytes": 3605
+    },
+    {
+      "path": "chb10/chb10_01.edf",
+      "bytes": 85028864
+    },
+    {
+      "path": "chb10/chb10_02.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_03.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_04.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_05.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_06.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_07.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_08.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_12.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_13.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_14.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_15.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_16.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_17.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_18.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_19.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_20.edf",
+      "bytes": 84934656
+    },
+    {
+      "path": "chb10/chb10_21.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_22.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_27.edf",
+      "bytes": 85005312
+    },
+    {
+      "path": "chb10/chb10_28.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_30.edf",
+      "bytes": 84946432
+    },
+    {
+      "path": "chb10/chb10_31.edf",
+      "bytes": 85040640
+    },
+    {
+      "path": "chb10/chb10_38.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb10/chb10_89.edf",
+      "bytes": 84793344
+    },
+    {
+      "path": "chb11/chb11-summary.txt",
+      "bytes": 4900
+    },
+    {
+      "path": "chb11/chb11_01.edf",
+      "bytes": 42376192
+    },
+    {
+      "path": "chb11/chb11_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_09.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_10.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_16.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_18.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_19.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_24.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_53.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_54.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_55.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_56.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_58.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_60.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_61.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_62.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_63.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_82.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_92.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb11/chb11_99.edf",
+      "bytes": 40994048
+    },
+    {
+      "path": "chb14/chb14-summary.txt",
+      "bytes": 3849
+    },
+    {
+      "path": "chb14/chb14_01.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_16.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_18.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_19.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_20.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_22.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_24.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_29.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_30.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_32.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_37.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_39.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb14/chb14_42.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb15/chb15-summary.txt",
+      "bytes": 6890
+    },
+    {
+      "path": "chb15/chb15_01.edf",
+      "bytes": 57179136
+    },
+    {
+      "path": "chb15/chb15_02.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_03.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_04.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_05.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_06.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_07.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_08.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_09.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_10.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_11.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_12.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_13.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_14.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_15.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_16.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_17.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_19.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_20.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_22.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_26.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_28.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_29.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_30.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_31.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_32.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_33.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_35.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_37.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_40.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_45.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_46.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_49.edf",
+      "bytes": 70537984
+    },
+    {
+      "path": "chb15/chb15_50.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_51.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_52.edf",
+      "bytes": 70226688
+    },
+    {
+      "path": "chb15/chb15_54.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_61.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_62.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb15/chb15_63.edf",
+      "bytes": 70051584
+    },
+    {
+      "path": "chb16/chb16-summary.txt",
+      "bytes": 3659
+    },
+    {
+      "path": "chb16/chb16_01.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_09.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_10.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_16.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb16/chb16_18.edf",
+      "bytes": 40556288
+    },
+    {
+      "path": "chb16/chb16_19.edf",
+      "bytes": 40556288
+    },
+    {
+      "path": "chb18/chb18-summary.txt",
+      "bytes": 5163
+    },
+    {
+      "path": "chb18/chb18_01.edf",
+      "bytes": 40680192
+    },
+    {
+      "path": "chb18/chb18_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_09.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_10.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_16.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_18.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_19.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_20.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_21.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_22.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_23.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_24.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_28.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_29.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_30.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_31.edf",
+      "bytes": 32607488
+    },
+    {
+      "path": "chb18/chb18_32.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_33.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_34.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_35.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb18/chb18_36.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19-summary.txt",
+      "bytes": 4334
+    },
+    {
+      "path": "chb19/chb19_01.edf",
+      "bytes": 40556288
+    },
+    {
+      "path": "chb19/chb19_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_09.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_10.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_16.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_18.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_19.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_20.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_21.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_22.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_23.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_24.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_28.edf",
+      "bytes": 51789056
+    },
+    {
+      "path": "chb19/chb19_29.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb19/chb19_30.edf",
+      "bytes": 47803648
+    },
+    {
+      "path": "chb20/chb20-summary.txt",
+      "bytes": 4160
+    },
+    {
+      "path": "chb20/chb20_01.edf",
+      "bytes": 51703040
+    },
+    {
+      "path": "chb20/chb20_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_16.edf",
+      "bytes": 49739008
+    },
+    {
+      "path": "chb20/chb20_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_21.edf",
+      "bytes": 51875072
+    },
+    {
+      "path": "chb20/chb20_22.edf",
+      "bytes": 10644736
+    },
+    {
+      "path": "chb20/chb20_23.edf",
+      "bytes": 42499328
+    },
+    {
+      "path": "chb20/chb20_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_28.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_29.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_30.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_31.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_34.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_59.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_60.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb20/chb20_68.edf",
+      "bytes": 31073536
+    },
+    {
+      "path": "chb21/chb21-summary.txt",
+      "bytes": 4309
+    },
+    {
+      "path": "chb21/chb21_01.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_09.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_10.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_11.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_12.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_13.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_14.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_16.edf",
+      "bytes": 51602688
+    },
+    {
+      "path": "chb21/chb21_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_18.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_19.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_20.edf",
+      "bytes": 42872064
+    },
+    {
+      "path": "chb21/chb21_21.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_22.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_23.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_24.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_28.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_29.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_30.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_31.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_32.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb21/chb21_33.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22-summary.txt",
+      "bytes": 4028
+    },
+    {
+      "path": "chb22/chb22_01.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_02.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_03.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_04.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_05.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_06.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_07.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_08.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_09.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_10.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_11.edf",
+      "bytes": 51774720
+    },
+    {
+      "path": "chb22/chb22_15.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_16.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_17.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_18.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_19.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_20.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_21.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_22.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_23.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_24.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_25.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_26.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_27.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_28.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_29.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_30.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_38.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_51.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_54.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb22/chb22_77.edf",
+      "bytes": 51617024
+    },
+    {
+      "path": "chb23/chb23-summary.txt",
+      "bytes": 1932
+    },
+    {
+      "path": "chb23/chb23_06.edf",
+      "bytes": 88161280
+    },
+    {
+      "path": "chb23/chb23_07.edf",
+      "bytes": 30152704
+    },
+    {
+      "path": "chb23/chb23_08.edf",
+      "bytes": 121793536
+    },
+    {
+      "path": "chb23/chb23_09.edf",
+      "bytes": 169886720
+    },
+    {
+      "path": "chb23/chb23_10.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb23/chb23_16.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb23/chb23_17.edf",
+      "bytes": 148230656
+    },
+    {
+      "path": "chb23/chb23_19.edf",
+      "bytes": 169580544
+    },
+    {
+      "path": "chb23/chb23_20.edf",
+      "bytes": 58992128
+    },
+    {
+      "path": "chb24/chb24-summary.txt",
+      "bytes": 2192
+    },
+    {
+      "path": "chb24/chb24_01.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_03.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_04.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_05.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_06.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_07.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_08.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_09.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_10.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_11.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_12.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_13.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_14.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_15.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_16.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_17.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_18.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_19.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_20.edf",
+      "bytes": 42399744
+    },
+    {
+      "path": "chb24/chb24_21.edf",
+      "bytes": 42399744
+    }
+  ],
+  "protocol": "CBraMod process1.py exact enumerated inclusion list",
+  "parameters": [
+    [
+      "01",
+      "01",
+      2,
+      46,
+      0
+    ],
+    [
+      "02",
+      "01",
+      2,
+      35,
+      0
+    ],
+    [
+      "03",
+      "01",
+      2,
+      38,
+      0
+    ],
+    [
+      "05",
+      "01",
+      2,
+      39,
+      0
+    ],
+    [
+      "06",
+      "01",
+      2,
+      24,
+      0
+    ],
+    [
+      "07",
+      "01",
+      2,
+      19,
+      0
+    ],
+    [
+      "08",
+      "02",
+      3,
+      29,
+      0
+    ],
+    [
+      "10",
+      "01",
+      2,
+      89,
+      0
+    ],
+    [
+      "11",
+      "01",
+      2,
+      99,
+      0
+    ],
+    [
+      "14",
+      "01",
+      2,
+      42,
+      0
+    ],
+    [
+      "20",
+      "01",
+      2,
+      68,
+      0
+    ],
+    [
+      "21",
+      "01",
+      2,
+      33,
+      0
+    ],
+    [
+      "22",
+      "01",
+      2,
+      77,
+      0
+    ],
+    [
+      "23",
+      "06",
+      7,
+      20,
+      0
+    ],
+    [
+      "24",
+      "01",
+      3,
+      21,
+      0
+    ],
+    [
+      "04",
+      "07",
+      1,
+      43,
+      1
+    ],
+    [
+      "09",
+      "02",
+      1,
+      19,
+      1
+    ],
+    [
+      "15",
+      "02",
+      1,
+      63,
+      1
+    ],
+    [
+      "16",
+      "01",
+      2,
+      19,
+      0
+    ],
+    [
+      "18",
+      "02",
+      1,
+      36,
+      1
+    ],
+    [
+      "19",
+      "02",
+      1,
+      30,
+      1
+    ]
+  ],
+  "missing_enumerated_recordings": [
+    "chb01/chb01_28.edf",
+    "chb01/chb01_35.edf",
+    "chb01/chb01_44.edf",
+    "chb01/chb01_45.edf",
+    "chb04/chb04_20.edf",
+    "chb06/chb06_11.edf",
+    "chb06/chb06_19.edf",
+    "chb06/chb06_20.edf",
+    "chb06/chb06_21.edf",
+    "chb06/chb06_22.edf",
+    "chb06/chb06_23.edf",
+    "chb08/chb08_06.edf",
+    "chb08/chb08_07.edf",
+    "chb08/chb08_08.edf",
+    "chb08/chb08_09.edf",
+    "chb08/chb08_25.edf",
+    "chb08/chb08_26.edf",
+    "chb08/chb08_27.edf",
+    "chb08/chb08_28.edf",
+    "chb10/chb10_09.edf",
+    "chb10/chb10_10.edf",
+    "chb10/chb10_11.edf",
+    "chb10/chb10_23.edf",
+    "chb10/chb10_24.edf",
+    "chb10/chb10_25.edf",
+    "chb10/chb10_26.edf",
+    "chb10/chb10_29.edf",
+    "chb10/chb10_32.edf",
+    "chb10/chb10_33.edf",
+    "chb10/chb10_34.edf",
+    "chb10/chb10_35.edf",
+    "chb10/chb10_36.edf",
+    "chb10/chb10_37.edf",
+    "chb10/chb10_39.edf",
+    "chb10/chb10_40.edf",
+    "chb10/chb10_41.edf",
+    "chb10/chb10_42.edf",
+    "chb10/chb10_43.edf",
+    "chb10/chb10_44.edf",
+    "chb10/chb10_45.edf",
+    "chb10/chb10_46.edf",
+    "chb10/chb10_47.edf",
+    "chb10/chb10_48.edf",
+    "chb10/chb10_49.edf",
+    "chb10/chb10_50.edf",
+    "chb10/chb10_51.edf",
+    "chb10/chb10_52.edf",
+    "chb10/chb10_53.edf",
+    "chb10/chb10_54.edf",
+    "chb10/chb10_55.edf",
+    "chb10/chb10_56.edf",
+    "chb10/chb10_57.edf",
+    "chb10/chb10_58.edf",
+    "chb10/chb10_59.edf",
+    "chb10/chb10_60.edf",
+    "chb10/chb10_61.edf",
+    "chb10/chb10_62.edf",
+    "chb10/chb10_63.edf",
+    "chb10/chb10_64.edf",
+    "chb10/chb10_65.edf",
+    "chb10/chb10_66.edf",
+    "chb10/chb10_67.edf",
+    "chb10/chb10_68.edf",
+    "chb10/chb10_69.edf",
+    "chb10/chb10_70.edf",
+    "chb10/chb10_71.edf",
+    "chb10/chb10_72.edf",
+    "chb10/chb10_73.edf",
+    "chb10/chb10_74.edf",
+    "chb10/chb10_75.edf",
+    "chb10/chb10_76.edf",
+    "chb10/chb10_77.edf",
+    "chb10/chb10_78.edf",
+    "chb10/chb10_79.edf",
+    "chb10/chb10_80.edf",
+    "chb10/chb10_81.edf",
+    "chb10/chb10_82.edf",
+    "chb10/chb10_83.edf",
+    "chb10/chb10_84.edf",
+    "chb10/chb10_85.edf",
+    "chb10/chb10_86.edf",
+    "chb10/chb10_87.edf",
+    "chb10/chb10_88.edf",
+    "chb11/chb11_20.edf",
+    "chb11/chb11_21.edf",
+    "chb11/chb11_22.edf",
+    "chb11/chb11_23.edf",
+    "chb11/chb11_28.edf",
+    "chb11/chb11_29.edf",
+    "chb11/chb11_30.edf",
+    "chb11/chb11_31.edf",
+    "chb11/chb11_32.edf",
+    "chb11/chb11_33.edf",
+    "chb11/chb11_34.edf",
+    "chb11/chb11_35.edf",
+    "chb11/chb11_36.edf",
+    "chb11/chb11_37.edf",
+    "chb11/chb11_38.edf",
+    "chb11/chb11_39.edf",
+    "chb11/chb11_40.edf",
+    "chb11/chb11_41.edf",
+    "chb11/chb11_42.edf",
+    "chb11/chb11_43.edf",
+    "chb11/chb11_44.edf",
+    "chb11/chb11_45.edf",
+    "chb11/chb11_46.edf",
+    "chb11/chb11_47.edf",
+    "chb11/chb11_48.edf",
+    "chb11/chb11_49.edf",
+    "chb11/chb11_50.edf",
+    "chb11/chb11_51.edf",
+    "chb11/chb11_52.edf",
+    "chb11/chb11_57.edf",
+    "chb11/chb11_59.edf",
+    "chb11/chb11_64.edf",
+    "chb11/chb11_65.edf",
+    "chb11/chb11_66.edf",
+    "chb11/chb11_67.edf",
+    "chb11/chb11_68.edf",
+    "chb11/chb11_69.edf",
+    "chb11/chb11_70.edf",
+    "chb11/chb11_71.edf",
+    "chb11/chb11_72.edf",
+    "chb11/chb11_73.edf",
+    "chb11/chb11_74.edf",
+    "chb11/chb11_75.edf",
+    "chb11/chb11_76.edf",
+    "chb11/chb11_77.edf",
+    "chb11/chb11_78.edf",
+    "chb11/chb11_79.edf",
+    "chb11/chb11_80.edf",
+    "chb11/chb11_81.edf",
+    "chb11/chb11_83.edf",
+    "chb11/chb11_84.edf",
+    "chb11/chb11_85.edf",
+    "chb11/chb11_86.edf",
+    "chb11/chb11_87.edf",
+    "chb11/chb11_88.edf",
+    "chb11/chb11_89.edf",
+    "chb11/chb11_90.edf",
+    "chb11/chb11_91.edf",
+    "chb11/chb11_93.edf",
+    "chb11/chb11_94.edf",
+    "chb11/chb11_95.edf",
+    "chb11/chb11_96.edf",
+    "chb11/chb11_97.edf",
+    "chb11/chb11_98.edf",
+    "chb14/chb14_05.edf",
+    "chb14/chb14_08.edf",
+    "chb14/chb14_09.edf",
+    "chb14/chb14_10.edf",
+    "chb14/chb14_15.edf",
+    "chb14/chb14_21.edf",
+    "chb14/chb14_23.edf",
+    "chb14/chb14_28.edf",
+    "chb14/chb14_31.edf",
+    "chb14/chb14_33.edf",
+    "chb14/chb14_34.edf",
+    "chb14/chb14_35.edf",
+    "chb14/chb14_36.edf",
+    "chb14/chb14_38.edf",
+    "chb14/chb14_40.edf",
+    "chb14/chb14_41.edf",
+    "chb15/chb15_18.edf",
+    "chb15/chb15_21.edf",
+    "chb15/chb15_23.edf",
+    "chb15/chb15_24.edf",
+    "chb15/chb15_25.edf",
+    "chb15/chb15_27.edf",
+    "chb15/chb15_34.edf",
+    "chb15/chb15_36.edf",
+    "chb15/chb15_38.edf",
+    "chb15/chb15_39.edf",
+    "chb15/chb15_41.edf",
+    "chb15/chb15_42.edf",
+    "chb15/chb15_43.edf",
+    "chb15/chb15_44.edf",
+    "chb15/chb15_47.edf",
+    "chb15/chb15_48.edf",
+    "chb15/chb15_53.edf",
+    "chb15/chb15_55.edf",
+    "chb15/chb15_56.edf",
+    "chb15/chb15_57.edf",
+    "chb15/chb15_58.edf",
+    "chb15/chb15_59.edf",
+    "chb15/chb15_60.edf",
+    "chb20/chb20_09.edf",
+    "chb20/chb20_10.edf",
+    "chb20/chb20_18.edf",
+    "chb20/chb20_19.edf",
+    "chb20/chb20_20.edf",
+    "chb20/chb20_24.edf",
+    "chb20/chb20_32.edf",
+    "chb20/chb20_33.edf",
+    "chb20/chb20_35.edf",
+    "chb20/chb20_36.edf",
+    "chb20/chb20_37.edf",
+    "chb20/chb20_38.edf",
+    "chb20/chb20_39.edf",
+    "chb20/chb20_40.edf",
+    "chb20/chb20_41.edf",
+    "chb20/chb20_42.edf",
+    "chb20/chb20_43.edf",
+    "chb20/chb20_44.edf",
+    "chb20/chb20_45.edf",
+    "chb20/chb20_46.edf",
+    "chb20/chb20_47.edf",
+    "chb20/chb20_48.edf",
+    "chb20/chb20_49.edf",
+    "chb20/chb20_50.edf",
+    "chb20/chb20_51.edf",
+    "chb20/chb20_52.edf",
+    "chb20/chb20_53.edf",
+    "chb20/chb20_54.edf",
+    "chb20/chb20_55.edf",
+    "chb20/chb20_56.edf",
+    "chb20/chb20_57.edf",
+    "chb20/chb20_58.edf",
+    "chb20/chb20_61.edf",
+    "chb20/chb20_62.edf",
+    "chb20/chb20_63.edf",
+    "chb20/chb20_64.edf",
+    "chb20/chb20_65.edf",
+    "chb20/chb20_66.edf",
+    "chb20/chb20_67.edf",
+    "chb22/chb22_12.edf",
+    "chb22/chb22_13.edf",
+    "chb22/chb22_14.edf",
+    "chb22/chb22_31.edf",
+    "chb22/chb22_32.edf",
+    "chb22/chb22_33.edf",
+    "chb22/chb22_34.edf",
+    "chb22/chb22_35.edf",
+    "chb22/chb22_36.edf",
+    "chb22/chb22_37.edf",
+    "chb22/chb22_39.edf",
+    "chb22/chb22_40.edf",
+    "chb22/chb22_41.edf",
+    "chb22/chb22_42.edf",
+    "chb22/chb22_43.edf",
+    "chb22/chb22_44.edf",
+    "chb22/chb22_45.edf",
+    "chb22/chb22_46.edf",
+    "chb22/chb22_47.edf",
+    "chb22/chb22_48.edf",
+    "chb22/chb22_49.edf",
+    "chb22/chb22_50.edf",
+    "chb22/chb22_52.edf",
+    "chb22/chb22_53.edf",
+    "chb22/chb22_55.edf",
+    "chb22/chb22_56.edf",
+    "chb22/chb22_57.edf",
+    "chb22/chb22_58.edf",
+    "chb22/chb22_59.edf",
+    "chb22/chb22_60.edf",
+    "chb22/chb22_61.edf",
+    "chb22/chb22_62.edf",
+    "chb22/chb22_63.edf",
+    "chb22/chb22_64.edf",
+    "chb22/chb22_65.edf",
+    "chb22/chb22_66.edf",
+    "chb22/chb22_67.edf",
+    "chb22/chb22_68.edf",
+    "chb22/chb22_69.edf",
+    "chb22/chb22_70.edf",
+    "chb22/chb22_71.edf",
+    "chb22/chb22_72.edf",
+    "chb22/chb22_73.edf",
+    "chb22/chb22_74.edf",
+    "chb22/chb22_75.edf",
+    "chb22/chb22_76.edf",
+    "chb23/chb23_11.edf",
+    "chb23/chb23_12.edf",
+    "chb23/chb23_13.edf",
+    "chb23/chb23_14.edf",
+    "chb23/chb23_15.edf",
+    "chb23/chb23_18.edf"
+  ],
+  "excluded_existing_recordings": [
+    "chb02/chb02_16+.edf",
+    "chb12/chb12_06.edf",
+    "chb12/chb12_08.edf",
+    "chb12/chb12_09.edf",
+    "chb12/chb12_10.edf",
+    "chb12/chb12_11.edf",
+    "chb12/chb12_19.edf",
+    "chb12/chb12_20.edf",
+    "chb12/chb12_21.edf",
+    "chb12/chb12_23.edf",
+    "chb12/chb12_24.edf",
+    "chb12/chb12_27.edf",
+    "chb12/chb12_28.edf",
+    "chb12/chb12_29.edf",
+    "chb12/chb12_32.edf",
+    "chb12/chb12_33.edf",
+    "chb12/chb12_34.edf",
+    "chb12/chb12_35.edf",
+    "chb12/chb12_36.edf",
+    "chb12/chb12_37.edf",
+    "chb12/chb12_38.edf",
+    "chb12/chb12_39.edf",
+    "chb12/chb12_40.edf",
+    "chb12/chb12_41.edf",
+    "chb12/chb12_42.edf",
+    "chb13/chb13_02.edf",
+    "chb13/chb13_03.edf",
+    "chb13/chb13_04.edf",
+    "chb13/chb13_05.edf",
+    "chb13/chb13_06.edf",
+    "chb13/chb13_07.edf",
+    "chb13/chb13_08.edf",
+    "chb13/chb13_09.edf",
+    "chb13/chb13_10.edf",
+    "chb13/chb13_11.edf",
+    "chb13/chb13_12.edf",
+    "chb13/chb13_13.edf",
+    "chb13/chb13_14.edf",
+    "chb13/chb13_15.edf",
+    "chb13/chb13_16.edf",
+    "chb13/chb13_18.edf",
+    "chb13/chb13_19.edf",
+    "chb13/chb13_21.edf",
+    "chb13/chb13_22.edf",
+    "chb13/chb13_24.edf",
+    "chb13/chb13_30.edf",
+    "chb13/chb13_36.edf",
+    "chb13/chb13_37.edf",
+    "chb13/chb13_38.edf",
+    "chb13/chb13_39.edf",
+    "chb13/chb13_40.edf",
+    "chb13/chb13_47.edf",
+    "chb13/chb13_55.edf",
+    "chb13/chb13_56.edf",
+    "chb13/chb13_58.edf",
+    "chb13/chb13_59.edf",
+    "chb13/chb13_60.edf",
+    "chb13/chb13_62.edf",
+    "chb17/chb17a_03.edf",
+    "chb17/chb17a_04.edf",
+    "chb17/chb17a_05.edf",
+    "chb17/chb17a_06.edf",
+    "chb17/chb17a_08.edf",
+    "chb17/chb17b_57.edf",
+    "chb17/chb17b_58.edf",
+    "chb17/chb17b_59.edf",
+    "chb17/chb17b_60.edf",
+    "chb17/chb17b_63.edf",
+    "chb17/chb17b_67.edf",
+    "chb17/chb17b_68.edf",
+    "chb17/chb17b_69.edf",
+    "chb17/chb17c_02.edf",
+    "chb17/chb17c_03.edf",
+    "chb17/chb17c_04.edf",
+    "chb17/chb17c_05.edf",
+    "chb17/chb17c_06.edf",
+    "chb17/chb17c_07.edf",
+    "chb17/chb17c_08.edf",
+    "chb17/chb17c_13.edf",
+    "chb24/chb24_02.edf",
+    "chb24/chb24_22.edf"
+  ]
+}

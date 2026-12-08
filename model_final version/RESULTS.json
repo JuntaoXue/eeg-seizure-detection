@@ -1,0 +1,75 @@
+{
+  "seed": 3407,
+  "best_epoch": 1,
+  "selection_metric": "validation_auroc",
+  "selection_direction": "max",
+  "best_validation_value": 0.9499063792728064,
+  "best_validation_auroc": 0.9499063792728064,
+  "patience_reference_auroc": 0.9499063792728064,
+  "trained_epochs": 3,
+  "patience": 2,
+  "min_delta": 0.0001,
+  "max_epochs": 10,
+  "stop_reason": "early_stopping",
+  "checkpoint_sha256": "73e79797a10e2e9ea1965e5740e8c8c6e71682d121578a7a0a15572963f47a3f",
+  "selection": {
+    "metric": "validation_auroc",
+    "direction": "max",
+    "value": 0.9499063792728064,
+    "candidate_epochs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "locked_at_unix": 1796515898.9875824,
+  "validation": {
+    "balanced_accuracy": 0.6396298715436535,
+    "auc_pr": 0.30092872703493084,
+    "auroc": 0.9499063792728064,
+    "confusion_matrix": [
+      [
+        22948,
+        17
+      ],
+      [
+        72,
+        28
+      ]
+    ],
+    "n_samples": 23065,
+    "n_positive": 100,
+    "threshold": 0.5,
+    "threshold_rule": "probability > 0.5",
+    "pr_definition": "auc(recall, precision)",
+    "loss": 0.015686089723746886
+  },
+  "test": {
+    "balanced_accuracy": 0.7186020690388809,
+    "auc_pr": 0.3423544049391103,
+    "auroc": 0.9008500450204016,
+    "confusion_matrix": [
+      [
+        16591,
+        121
+      ],
+      [
+        140,
+        112
+      ]
+    ],
+    "n_samples": 16964,
+    "n_positive": 252,
+    "threshold": 0.5,
+    "threshold_rule": "probability > 0.5",
+    "pr_definition": "auc(recall, precision)",
+    "loss": 0.04655521569747873
+  },
+  "complete": true,
+  "checkpoint_selection": "maximum observed full-validation AUROC; strict higher AUROC updates best; min_delta controls patience",
+  "single_run": true,
+  "not_a_five_seed_mean": true,
+  "sample_standard_deviation": null,
+  "metric_units": "fractions [0,1]",
+  "task": "10-second window classification; not seizure-event sensitivity or false alarms/hour"
+}
