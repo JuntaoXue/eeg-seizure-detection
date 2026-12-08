@@ -1,6 +1,8 @@
-numpy>=2.0
-scipy>=1.13
-scikit-learn>=1.5
-torch>=2.4
-transformers>=4.40
-pyedflib>=0.1.38
+# Python 3.12 recommended. Use a PyTorch wheel appropriate for your CPU/CUDA.
+torch==2.8.0
+transformers==5.22.0
+safetensors==0.8.0
+numpy==2.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+pyEDFlib==0.1.42
